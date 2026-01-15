@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<title>RGM & ASSOCIATES</title>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+		<link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,400,500,600,700,800&display=swap"
+			rel="stylesheet">
+
+		<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+		<link rel="stylesheet" href="css/animate.css">
+
+		<link rel="stylesheet" href="css/owl.carousel.min.css">
+		<link rel="stylesheet" href="css/owl.theme.default.min.css">
+		<link rel="stylesheet" href="css/magnific-popup.css">
+
+		<link rel="stylesheet" href="css/flaticon.css">
+		<link rel="stylesheet" href="css/style.css">
+		<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+	</head>
+
+	<body>
+
+		<div class="wrap">
+			<div class="container">
+				<div class="row">
+					<div class="col-md-12">
+						<div class="bg-wrap">
+							<div class="row">
+								<div class="col-md-6 d-flex align-items-center">
+									<p class="mb-0 phone pl-md-2">
+										<a href="#" class="mr-2"><span class="fa fa-phone mr-1"></span>+91
+											709 594 9594</a>
+										<a href="#"><span
+												class="fa fa-paper-plane mr-1"></span>camanish@rgmassociates.co.in</a>
+									</p>
+								</div>
+								<div class="col-md-6 d-flex justify-content-md-end">
+									<div class="social-media">
+										<p class="mb-0 d-flex">
+											<a href="#" class="d-flex align-items-center justify-content-center"><span
+													class="fa fa-facebook"><i class="sr-only">Facebook</i></span></a>
+											<a href="#" class="d-flex align-items-center justify-content-center"><span
+													class="fa fa-twitter"><i class="sr-only">Twitter</i></span></a>
+											<a href="#" class="d-flex align-items-center justify-content-center"><span
+													class="fa fa-instagram"><i class="sr-only">Instagram</i></span></a>
+											<a href="#" class="d-flex align-items-center justify-content-center"><span
+													class="fa fa-dribbble"><i class="sr-only">Dribbble</i></span></a>
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+        <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --glass-bg: rgba(255, 255, 255, 0.75);
+            --glass-border: rgba(255, 255, 255, 0.4);
+            --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            padding: 20px;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Animated Background */
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Floating Shapes for Depth */
+        .shape {
+            position: absolute;
+            filter: blur(50px);
+            z-index: -1;
+            animation: floatShape 10s infinite ease-in-out alternate;
+        }
+        .shape-1 {
+            top: -10%;
+            left: -10%;
+            width: 300px;
+            height: 300px;
+            background: #4f46e5;
+            border-radius: 50%;
+        }
+        .shape-2 {
+            bottom: -10%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: #ec4899;
+            border-radius: 50%;
+            animation-delay: -5s;
+        }
+
+        @keyframes floatShape {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(30px, 50px); }
+        }
+
+        /* Main Glass Container */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            box-shadow: var(--glass-shadow);
+            max-width: 1000px;
+            width: 100%;
+            display: flex;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: cardEntrance 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+        }
+
+        @keyframes cardEntrance {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Left Side: Image */
+        .profile-section {
+            flex: 1;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.3);
+            border-right: 1px solid var(--glass-border);
+            position: relative;
+        }
+
+        .img-wrapper {
+            width: 280px;
+            height: 350px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            transition: transform 0.4s ease;
+            position: relative;
+        }
+
+        .img-wrapper:hover {
+            transform: scale(1.02);
+        }
+
+        .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .badge {
+            margin-top: 20px;
+            padding: 8px 16px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Right Side: Content */
+        .content-section {
+            flex: 1.5;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+            color: var(--text-dark);
+        }
+
+        header h2 {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 25px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        /* Description */
+        .description {
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 25px;
+            font-size: 1rem;
+        }
+
+        .description strong {
+            color: var(--text-dark);
+        }
+
+        /* Stats Grid */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .stat-item {
+            background: rgba(255, 255, 255, 0.5);
+            padding: 15px;
+            border-radius: 12px;
+            text-align: center;
+            transition: transform 0.3s ease,background 0.3s ease;
+            cursor: default;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+
+        /* Contact Info */
+        .contact-info {
+            margin-top: auto;
+            border-top: 1px solid rgba(0,0,0,0.05);
+            padding-top: 25px;
+        }
+
+        .contact-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .contact-row:hover {
+            color: var(--primary-color);
+        }
+
+        .contact-row i {
+            width: 25px;
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+
+        .contact-row a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Buttons */
+        .actions {
+            margin-top: 25px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border-radius: 12px;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+        }
+
+        .btn-primary {
+            background: var(--primary-color);
+            color: white;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--text-dark);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .btn-secondary:hover {
+            background: #f8fafc;
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: rgba(30, 41, 59, 0.9);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+            z-index: 1000;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 850px) {
+            .glass-card {
+                flex-direction: column;
+            }
+            
+            .profile-section {
+                border-right: none;
+                border-bottom: 1px solid var(--glass-border);
+                padding: 30px 20px;
+            }
+
+            .img-wrapper {
+                width: 200px;
+                height: 250px;
+            }
+
+            .content-section {
+                padding: 30px 20px;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stat-item {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                text-align: left;
+            }
+            
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+
+
+		<style>
+			.navbar-brand {
+				display: flex;
+				align-items: center;
+				gap: 12px;
+				text-decoration: none;
+			}
+
+			.brand-logo {
+				height: 55px;
+				width: auto;
+			}
+
+			.brand-text {
+				display: flex;
+				flex-direction: column;
+				font-family: "Times New Roman", Times, serif;
+			}
+
+			.firm-name {
+				margin: 0;
+				font-size: 30px;
+				font-weight: bold;
+				letter-spacing: 2px;
+				color: #000;
+			}
+
+			.brand-line {
+				width: 100%;
+				border: none;
+				height: 2px;
+				background-color: #000;
+				margin: 4px 0;
+			}
+
+			.firm-subtitle {
+				margin: 0;
+				font-size: 20px;
+				letter-spacing: 3px;
+				color: #000;
+			}
+		</style>
+		<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+			<div class="container">
+				<a class="navbar-brand" href="index.html">
+					<img src="images/logo.jpg" alt="Logo" class="brand-logo">
+
+					<div class="brand-text mr-5">
+						<p class="firm-name">RGM &amp; ASSOCIATES</p>
+						<hr class="brand-line">
+						<p class="firm-subtitle">CHARTERED ACCOUNTANTS</p>
+					</div>
+				</a>
+
+
+
+
+
+
+
+
+				<form action="#" class="searchform order-sm-start order-lg-last">
+					<div class="form-group d-flex">
+					</div>
+				</form>
+				<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav"
+					aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="fa fa-bars"></span> Menu
+				</button>
+				<div class="collapse navbar-collapse" id="ftco-nav">
+					<ul class="navbar-nav m-auto">
+						<li class="nav-item active"><a href="index.html" class="nav-link">Home</a></li>
+						<li class="nav-item dropdown">
+							<a href="about.html" class="nav-link" id="aboutDropdown" role="button"
+								data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+								About
+							</a>
+							<div class="dropdown-menu" aria-labelledby="aboutDropdown">
+								<a class="dropdown-item" href="partners.html">Partners</a>
+							</div>
+						</li>
+
+						<li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+						<li class="nav-item"><a href="calculator.html" class="nav-link">Calculator</a></li>
+
+						<li class="nav-item"><a href="contact_updated.html" class="nav-link">Contact</a></li>
+						
+						
+					</ul>
+				</div>
+			</div>
+		</nav>
+		<!-- END nav -->
+
+         <!-- Decorative Background Shapes -->
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <!-- Main Card -->
+    <main class="glass-card">
+        
+        <!-- Left Column: Image -->
+        <section class="profile-section">
+            <div class="img-wrapper">
+                <!-- Using the provided URL, fallback to a generic placeholder if error -->
+                <img src="https://z-cdn-media.chatglm.cn/files/7cabe3d2-3966-4191-b182-6192ab67e4db.png?auth_key=1867170544-bdd64fb25a6b400ba3b38dbed0f95719-0-717c356b20842378c190cbc5a1ca2a8d" 
+                     alt="CA Madhukar N Hiregange" 
+                     onerror="this.src='https://picsum.photos/seed/madhukar/400/500';">
+            </div>
+            <div class="badge">
+                <i class="fas fa-check-circle"></i> Verified Partner
+            </div>
+        </section>
+
+        <!-- Right Column: Details -->
+        <section class="content-section">
+            <header>
+                <h1>Baratam Venkata Sai Manish (FCA, CMA, B. Com)</h1>
+                <h2>Partner & Founder</h2>
+            </header>
+
+            <div class="description">
+                <p>With <strong>10 years of professional experience</strong>, he has built a prestigious institution covering <strong>17 locations</strong> across India with over <strong>100 professionals</strong>.</p>
+                <br>
+                <p>A prolific author, he has published <strong>37 books</strong>, including 12 on GST. Actively involved in ICAI voluntary work, he focuses on professional reforms and enhancing education standards. He also supports students through the <strong>Empower Education Foundation</strong> and other non-profit initiatives.</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-number">37+</span>
+                    <span class="stat-label">Years Exp.</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">37</span>
+                    <span class="stat-label">Books Authored</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100+</span>
+                    <span class="stat-label">Team Members</span>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <div class="contact-row">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:madhukar@hnaindia.com">madhukar@hnaindia.com</a>
+                </div>
+                <div class="contact-row">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:+919845011210">+91 98450 11210</a>
+                </div>
+                <div class="contact-row">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Hyderabad, India</span>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button class="btn btn-primary" onclick="handleContact()">
+                    <i class="fas fa-paper-plane"></i> Get in Touch
+                </button>
+                <button class="btn btn-secondary" onclick="copyEmail()">
+                    <i class="far fa-copy"></i> Copy Email
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Toast Notification Element -->
+    <div id="toast" class="toast">
+        <i class="fas fa-info-circle"></i>
+        <span id="toast-msg">Action Successful</span>
+    </div>
+
+    <script>
+        // Show Toast Notification Logic
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-msg');
+            
+            toastMsg.innerText = message;
+            toast.classList.add('show');
+
+            // Hide after 3 seconds
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Copy Email Function
+        function copyEmail() {
+            const email = "madhukar@hnaindia.com";
+            navigator.clipboard.writeText(email).then(() => {
+                showToast("Email copied to clipboard!");
+            }).catch(err => {
+                showToast("Failed to copy email.");
+                console.error('Async: Could not copy text: ', err);
+            });
+        }
+
+        // Contact Button Handler
+        function handleContact() {
+            // In a real scenario, this might open a contact modal or redirect
+            // Here we simulate an action
+            showToast("Redirecting to email client...");
+            setTimeout(() => {
+                window.location.href = "mailto:madhukar@hnaindia.com";
+            }, 1000);
+        }
+
+        // Add staggered animation to stat items on load
+        document.addEventListener("DOMContentLoaded", () => {
+            const stats = document.querySelectorAll('.stat-item');
+            stats.forEach((stat, index) => {
+                stat.style.opacity = '0';
+                stat.style.animation = `cardEntrance 0.5s ease forwards ${index * 0.1 + 0.5}s`;
+            });
+        });
+    </script>
+		
+
+		<footer class="footer">
+			<div class="container-fluid px-lg-5">
+				<div class="row">
+					<div class="col-md-9 py-5">
+						<div class="row">
+							<div class="col-md-4 mb-md-0 mb-4">
+								<h2 class="footer-heading">About us</h2>
+								<p>. Our team combines industry knowledge with a client-centric approach, ensuring
+									practical and strategic insights that drive growth, enhance compliance, and optimize
+									financial performance for businesses of all sizes, both domestically and globally..
+								</p>
+								<ul class="ftco-footer-social p-0">
+									<li class="ftco-animate"><a href="#" data-toggle="tooltip" data-placement="top"
+											title="Twitter"><span class="fa fa-twitter"></span></a></li>
+									<li class="ftco-animate"><a href="#" data-toggle="tooltip" data-placement="top"
+											title="Facebook"><span class="fa fa-facebook"></span></a></li>
+									<li class="ftco-animate"><a href="#" data-toggle="tooltip" data-placement="top"
+											title="Instagram"><span class="fa fa-instagram"></span></a></li>
+								</ul>
+							</div>
+							<div class="col-md-8">
+								<div class="row justify-content-center">
+									<div class="col-md-12 col-lg-10">
+										<div class="row">
+											<div class="col-md-4 mb-md-0 mb-4">
+												<h2 class="footer-heading">Services</h2>
+												<ul class="list-unstyled">
+													<li><a href="#" class="py-1 d-block">Accounting</a></li>
+													<li><a href="#" class="py-1 d-block">Tax compliance & Payroll</a>
+													</li>
+													<li><a href="#" class="py-1 d-block">Financial Services</a></li>
+													<li><a href="#" class="py-1 d-block">Growth & Funding Access</a>
+													</li>
+												</ul>
+											</div>
+											<div class="col-md-4 mb-md-0 mb-4">
+												<h2 class="footer-heading">Discover</h2>
+												<ul class="list-unstyled">
+													<li><a href="#" class="py-1 d-block">About us</a></li>
+													<li><a href="#" class="py-1 d-block">Contract us</a></li>
+													<li><a href="#" class="py-1 d-block">Terms &amp; Conditions</a></li>
+													<li><a href="#" class="py-1 d-block">Policies</a></li>
+												</ul>
+											</div>
+											<div class="col-md-4 mb-md-0 mb-4">
+												<h2 class="footer-heading">Contact Us</h2>
+												<ul class="list-unstyled">
+													<li><a href="#" class="py-1 d-block">+91 709 594 9594</a></li>
+													<li><a href="#" class="py-1 d-block">0891 3557 565</a></li>
+													<li><a href="#"
+															class="py-1 d-block">camanish@rgmassociates.co.in</a></li>
+													<li><a href="#" class="py-1 d-block"></a></li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="row mt-md-5">
+							<div class="col-md-12">
+								<p class="copyright">
+									<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+									Copyright &copy;
+									<script>document.write(new Date().getFullYear());</script> All rights reserved
+									<i class="fa fa-heart" aria-hidden="true"></i> <a href="https://.com"
+										target="_blank"></a>
+									<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+								</p>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-3 py-md-5 py-4 aside-stretch-right pl-lg-5">
+						<h2 class="footer-heading">Free consultation</h2>
+						<form action="#" class="form-consultation">
+							<div class="form-group">
+								<input type="text" class="form-control" placeholder="Your Name">
+							</div>
+							<div class="form-group">
+								<input type="text" class="form-control" placeholder="Your Email">
+							</div>
+							<div class="form-group">
+								<input type="text" class="form-control" placeholder="Subject">
+							</div>
+							<div class="form-group">
+								<textarea name="" id="" cols="30" rows="3" class="form-control"
+									placeholder="Message"></textarea>
+							</div>
+							<div class="form-group">
+								<button type="submit" class="form-control submit px-3">Send A Message</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+
+
+		<!-- loader -->
+		<div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
+				<circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+				<circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
+					stroke="#F96D00" />
+			</svg></div>
+
+
+		<script src="js/jquery.min.js"></script>
+		<script src="js/jquery-migrate-3.0.1.min.js"></script>
+		<script src="js/popper.min.js"></script>
+		<script src="js/bootstrap.min.js"></script>
+		<script src="js/jquery.easing.1.3.js"></script>
+		<script src="js/jquery.waypoints.min.js"></script>
+		<script src="js/jquery.stellar.min.js"></script>
+		<script src="js/jquery.animateNumber.min.js"></script>
+		<script src="js/owl.carousel.min.js"></script>
+		<script src="js/jquery.magnific-popup.min.js"></script>
+		<script src="js/scrollax.min.js"></script>
+		<script
+			src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+		<script src="js/google-map.js"></script>
+		<script src="js/main.js"></script>
+
+	</body>
+
+</html>

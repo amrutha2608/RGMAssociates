@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGM & ASSOCIATES</title>
+    
+    <!-- Font Awesome 6 (New) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome 4.7 (Legacy) -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,400,500,600,700,800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap & Other Assets -->
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+        /* 
+           HEAD OFFICE & GENERAL STYLES
+           Prefix: hna-contact-
+        */
+
+        /* Main Container Wrapper */
+        .hna-contact-wrapper {
+            background-color: #f4f6f9;
+            padding: 40px 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            box-sizing: border-box;
+            width: 100%;
+        }
+
+        .hna-contact-wrapper * {
+            box-sizing: border-box;
+        }
+
+        /* Center Content Container */
+        .hna-contact-container {
+            max-width: 1400px;
+            width: 100%;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        /* Left Side: Text Content */
+        .hna-contact-details-section {
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Heading Styles */
+        .hna-contact-subtitle {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #007bff;
+            font-weight: 700;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .hna-contact-title {
+            font-size: 32px;
+            margin: 0 0 30px 0;
+            color: #1a1a1a;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        /* Company Name & Address Block */
+        .hna-contact-info-group {
+            margin-bottom: 30px;
+        }
+
+        .hna-contact-company-name {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        /* Detail Items (Icon + Text) */
+        .hna-contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .hna-contact-icon-box {
+            width: 45px;
+            height: 45px;
+            background-color: rgba(0, 123,255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            flex-shrink: 0;
+            color: #007bff;
+            font-size: 18px;
+        }
+
+        .hna-contact-text-content {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hna-contact-label {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 4px;
+            font-weight: 600;
+        }
+
+        .hna-contact-value {
+            font-size: 16px;
+            color: #444;
+            line-height: 1.5;
+        }
+
+        .hna-contact-value a {
+            color: #444;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .hna-contact-value a:hover {
+            color: #007bff;
+        }
+
+        /* Right Side: Map Section */
+        .hna-contact-map-section {
+            position: relative;
+            min-height: 400px;
+            background-color: #e0e0e0;
+        }
+
+        .hna-contact-map-frame {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+            min-height: 450px;
+        }
+
+        /* Responsive Design for Head Office */
+        @media (max-width: 1024px) {
+            .hna-contact-details-section {
+                padding: 50px;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .hna-contact-container {
+                grid-template-columns: 1fr;
+                max-width: 100%;
+            }
+            .hna-contact-details-section {
+                padding: 40px 30px;
+            }
+            .hna-contact-map-section {
+                height: 350px;
+                order: 2;
+            }
+        }
+
+
+        /* 
+           BRANCH OFFICE STYLES
+           Prefix: hna-contact-branch-
+        */
+        
+        .hna-contact-branch-wrapper {
+            background-color: #f4f6f9;
+            padding: 40px 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            box-sizing: border-box;
+            width: 100%;
+            margin-bottom: 0;
+        }
+
+        .hna-contact-branch-wrapper * {
+            box-sizing: border-box;
+        }
+
+        .hna-contact-branch-container {
+            max-width: 1400px;
+            width: 100%;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 50px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .hna-contact-branch-title {
+            font-size: 32px;
+            margin-top: 0;
+            margin-bottom: 30px;
+            color: #1a1a1a;
+            font-weight: 800;
+            position: relative;
+            display: inline-block;
+        }
+
+        .hna-contact-branch-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: #007bff;
+            margin-top: 10px;
+            border-radius: 2px;
+        }
+
+        .hna-branch-list {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .hna-branch-item {
+            display: grid;
+            grid-template-columns: 200px 1fr 250px;
+            align-items: center;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .hna-branch-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .hna-branch-city {
+            font-size: 20px;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+
+        .hna-branch-details {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .hna-branch-details p {
+            margin: 0 0 5px 0;
+        }
+
+        .hna-branch-detail-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 4px;
+        }
+
+        .hna-branch-icon {
+            color: #007bff;
+            width: 16px;
+            text-align: center;
+        }
+
+        .hna-branch-actions {
+            text-align: right;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .hna-branch-link {
+            display: inline-flex;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #ffffff;
+            border: 2px solid #007bff;
+            color: #007bff;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .hna-branch-link i {
+            margin-left: 8px;
+        }
+
+        .hna-branch-link:hover {
+            background-color: #007bff;
+            color: #ffffff;
+        }
+
+        /* Responsive Design for Branch */
+        @media (max-width: 1024px) {
+            .hna-branch-item {
+                grid-template-columns: 150px 1fr;
+                gap: 15px;
+            }
+            .hna-branch-actions {
+                grid-column: 2;
+                text-align: left;
+                margin-top: 10px;
+            }
+            .hna-branch-link {
+                padding: 8px 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hna-contact-branch-container {
+                padding: 30px 20px;
+            }
+            .hna-branch-item {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .hna-branch-actions {
+                width: 100%;
+                text-align: left;
+                justify-content: flex-start;
+                margin-top: 15px;
+            }
+        }
+
+
+        /* 
+           GENERAL THEME STYLES 
+        */
+        body {
+            font-family: "Montserrat", Arial, sans-serif;
+            background: #fff;
+            font-size: 15px;
+            line-height: 1.8;
+            font-weight: 400;
+            color: gray; 
+            margin: 0;
+        }
+
+        .wrap { position: relative; z-index: 0; width: 100%; }
+        .wrap .bg-wrap { background: #413c69; padding: 0; position: relative; z-index: 0; }
+        .wrap .phone { z-index: 1; }
+        .wrap .phone a { color: #fff; font-size: 12px; }
+        
+        .social-media { display: inline-block; }
+        .social-media p a { width: 40px; height: 40px; margin-right: 1px; display: flex; align-items: center; justify-content: center; border-radius: 4px; text-decoration: none; }
+
+        .ftco-navbar-light {
+            background: #fff !important;
+            z-index: 3;
+            padding: 0;
+            -webkit-box-shadow: 0px 5px 20px -17px rgba(0, 0, 0, 0.34);
+            -moz-box-shadow: 0px 5px 20px -17px rgba(0, 0, 0, 0.34);
+            box-shadow: 0px 5px 20px -17px rgba(0, 0, 0, 0.34);
+        }
+
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            font-family: "Times New Roman", Times, serif;
+            color: #28A745;
+            font-weight: 700;
+            font-size: 28px;
+        }
+
+        .brand-logo {
+            width: 80px !important;
+            max-width: none !important;
+            height: auto !important;
+            border-radius: 5px;
+        }
+
+        .brand-text { display: flex; flex-direction: column; }
+        .firm-name { margin: 0; font-size: 30px; font-weight: bold; letter-spacing: 2px; color: #000; }
+        .brand-line { width: 100%; border: none; height: 2px; background-color: #000; margin: 4px 0; }
+        .firm-subtitle { margin: 0; font-size: 20px; letter-spacing: 3px; color: #000; }
+
+        .navbar-nav { display: -webkit-box; display: -ms-flexbox; display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; -ms-flex-direction: column; flex-direction: column; padding-left: 0; margin-bottom: 0; list-style: none; }
+        .nav-link { display: block; padding: 0.5rem 1rem; text-decoration: none; }
+        .nav-item { position: relative; }
+        
+        @media (min-width: 992px) {
+            .navbar-nav {
+                -webkit-box-orient: horizontal;
+                -webkit-box-direction: normal;
+                -ms-flex-direction: row;
+                flex-direction: row;
+            }
+        }
+
+        .ftco-navbar-light .navbar-nav > .nav-item > .nav-link {
+            font-size: 14px;
+            padding-top: 2.3rem;
+            padding-bottom: 2.3rem;
+            padding-left: 18px;
+            padding-right: 18px;
+            font-weight: 700;
+            color: #000000;
+            text-transform: uppercase;
+            opacity: 1 !important;
+        }
+        
+        .ftco-navbar-light .navbar-nav > .nav-item > .nav-link:hover { color: #1ba12d; }
+        .ftco-navbar-light .navbar-nav > .nav-item.active > a { color: #1ba12d; }
+
+        .navbar-collapse {
+            -ms-flex-preferred-size: 100%;
+            flex-basis: 100%;
+            -webkit-box-flex: 1;
+            -ms-flex-positive: 1;
+            flex-grow: 1;
+            -webkit-box-align: center;
+            -ms-flex-align: center;
+            align-items: center;
+        }
+
+        .footer {
+            padding: 0;
+            overflow: hidden;
+            background: #252525;
+            color: #fff;
+        }
+
+        .footer-heading {
+            font-size: 18px;
+            margin-bottom: 30px;
+            font-weight: 600;
+            color: #fff;
+            text-transform: uppercase;
+        }
+        
+        .footer a { color: #1ba12d; }
+        .footer ul.list-unstyled li a { color: rgba(255,255,255,0.5); }
+        
+        .form-consultation { width: 100%; }
+        .form-consultation .form-control {
+            height: 44px !important;
+            background: rgba(255,255,255,0.1) !important;
+            color: rgba(255,255,255,0.3) !important;
+            border: none;
+        }
+        .form-consultation .submit {
+            background: #1ba12d !important;
+            color: #fff !important;
+        }
+        .copyright { color: rgba(255,255,255,0.5); }
+
+        #ftco-loader {
+            position: fixed;
+            width: 96px;
+            height: 96px;
+            left: 50%;
+            top: 50%;
+            -webkit-transform: translate(-50%, -50%);
+            -ms-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+            background-color: rgba(255, 255, 255, 0.9);
+            -webkit-box-shadow: 0px 24px 64px rgba(0, 0, 0, 0.24);
+            box-shadow: 0px 24px 64px rgba(0, 0, 0, 0.24);
+            border-radius: 16px;
+            opacity: 0;
+            visibility: hidden;
+            -webkit-transition: opacity .2s ease-out, visibility 0s linear .2s;
+            -o-transition: opacity .2s ease-out, visibility 0s linear .2s;
+            transition: opacity .2s ease-out, visibility 0s linear .2s;
+            z-index: 1000;
+        }
+        #ftco-loader.fullscreen { padding: 0; left: 0; top: 0; width: 100%; height: 100%; -webkit-transform: none; -ms-transform: none; transform: none; background-color: #fff; border-radius: 0; -webkit-box-shadow: none; box-shadow: none; }
+        #ftco-loader.show { -webkit-transition: opacity .4s ease-out, visibility 0s linear 0s; -o-transition: opacity .4s ease-out, visibility 0s linear 0s; transition: opacity .4s ease-out, visibility 0s linear 0s; visibility: visible; opacity: 1; }
+        #ftco-loader .circular { -webkit-animation: loader-rotate 2s linear infinite; animation: loader-rotate 2s linear infinite; position: absolute; left: calc(50% - 24px); top: calc(50% - 24px); display: block; -webkit-transform: rotate(0deg); -ms-transform: rotate(0deg); transform: rotate(0deg); }
+        #ftco-loader .path { stroke-dasharray: 1, 200; stroke-dashoffset: 0; -webkit-animation: loader-dash 1.5s ease-in-out infinite; animation: loader-dash 1.5s ease-in-out infinite; stroke-linecap: round; }
+
+        @-webkit-keyframes loader-rotate { 100% { -webkit-transform: rotate(360deg); transform: rotate(360deg); } }
+        @keyframes loader-rotate { 100% { -webkit-transform: rotate(360deg); transform: rotate(360deg); } }
+        @-webkit-keyframes loader-dash { 0% { stroke-dasharray: 1, 200; stroke-dashoffset: 0; } 50% { stroke-dasharray: 89, 200; stroke-dashoffset: -35px; } 100% { stroke-dasharray: 89, 200; stroke-dashoffset: -136px; } }
+        @keyframes loader-dash { 0% { stroke-dasharray: 1, 200; stroke-dashoffset: 0; } 50% { stroke-dasharray: 89, 200; stroke-dashoffset: -35px; } 100% { stroke-dasharray: 89, 200; stroke-dashoffset: -136px; } }
+
+        /* 
+           ICON FIX CRITICAL CSS
+           This ensures FontAwesome works on both 'span' (FA 4.7) and 'i' (FA 6)
+        */
+        .fa {
+            font-family: "FontAwesome" !important;
+           
+            font-style: normal;
+            font-weight: normal;
+            font-variant: normal;
+            text-transform: none;
+            line-height: 1;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Target specific FA 6 classes */
+        .fa-solid, .fa-regular, .fa-brands {
+            font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands" !important;
+        }
+
+        /* Ensure spans behave as icons */
+        span.fa, i.fa-solid {
+            display: inline-block;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="wrap">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="bg-wrap">
+                        <div class="row">
+                            <div class="col-md-6 d-flex align-items-center">
+                                <p class="mb-0 phone pl-md-2">
+                                    <a href="#" class="mr-2"><span class="fa fa-phone mr-1"></span>+91
+                                        709 594 9594</a>
+                                    <a href="#"><span
+                                            class="fa fa-paper-plane mr-1"></span>camanish@rgmassociates.co.in</a>
+                                </p>
+                            </div>
+                            <div class="col-md-6 d-flex justify-content-md-end">
+                                <div class="social-media">
+                                    <p class="mb-0 d-flex">
+                                        <a href="#" class="d-flex align-items-center justify-content-center"><span
+                                                class="fa fa-facebook"><i class="sr-only">Facebook</i></span></a>
+                                        <a href="#" class="d-flex align-items-center justify-content-center"><span
+                                                class="fa fa-twitter"><i class="sr-only">Twitter</i></span></a>
+                                        <a href="#" class="d-flex align-items-center justify-content-center"><span
+                                                class="fa fa-instagram"><i class="sr-only">Instagram</i></span></a>
+                                        <a href="#" class="d-flex align-items-center justify-content-center"><span
+                                                class="fa fa-dribbble"><i class="sr-only">Dribbble</i></span></a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo.jpg" alt="Logo" class="brand-logo">
+
+                <div class="brand-text mr-5">
+                    <p class="firm-name">RGM &amp; ASSOCIATES</p>
+                    <hr class="brand-line">
+                    <p class="firm-subtitle">CHARTERED ACCOUNTANTS</p>
+                </div>
+            </a>
+
+            <form action="#" class="searchform order-sm-start order-lg-last">
+                <div class="form-group d-flex">
+                </div>
+            </form>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav"
+                aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fa fa-bars"></span> Menu
+            </button>
+            <div class="collapse navbar-collapse" id="ftco-nav">
+                <ul class="navbar-nav m-auto">
+                    <li class="nav-item "><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="about.html" class="nav-link" id="aboutDropdown" role="button"
+                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            About
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <a class="dropdown-item" href="about.html">About Us</a>
+                            <a class="dropdown-item" href="testing.html">Partners</a>
+                        </div>
+
+                    </li>
+
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="calculator.html" class="nav-link">Calculator</a></li>
+                    <li class="nav-item active"><a href="contact_updated.html" class="nav-link">Contact</a></li>
+                    <li class="nav-item"><a href="" class="nav-link">blog</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Start of Contact Section -->
+    <div class="hna-contact-wrapper">
+
+        <div class="hna-contact-container">
+
+            <!-- Left Column: Contact Details -->
+            <div class="hna-contact-details-section">
+                <span class="hna-contact-subtitle">Get in Touch</span>
+                <h2 class="hna-contact-title">Head Office</h2>
+
+                <div class="hna-contact-info-group">
+                    <h3 class="hna-contact-company-name">RGM & ASSOCIATES</h3>
+
+                    <!-- Address Item -->
+                    <div class="hna-contact-item">
+                        <div class="hna-contact-icon-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="hna-contact-text-content">
+                            <span class="hna-contact-label">Address</span>
+                            <span class="hna-contact-value">
+                                Plot No.403, 4Th Floor, Kanaka Surya Towers, <br>Opp. Maharaja Bank, Dwaraka Nagar,
+                                3rd Lane, <br>Visakhapatnam-530016
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Phone Item -->
+                    <div class="hna-contact-item">
+                        <div class="hna-contact-icon-box">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="hna-contact-text-content">
+                            <span class="hna-contact-label">Phone</span>
+                            <span class="hna-contact-value">
+                                <a href="tel:+919876543210">+91 709 5949 594</a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Email Item -->
+                    <div class="hna-contact-item">
+                        <div class="hna-contact-icon-box">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="hna-contact-text-content">
+                            <span class="hna-contact-label">Email</span>
+                            <span class="hna-contact-value">
+                                <a href="mailto:info@hnallp.com">camanishrgmassociates.co.in</a>
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Right Column: Google Map -->
+            <div class="hna-contact-map-section">
+                <iframe class="hna-contact-map-frame"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3800.3650255825305!2d83.30503379999999!3d17.727431699999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3943002fb58901%3A0x1fa2f6f03efedbca!2sDWARKA%20NAGAR!5e0!3m2!1sen!2sin"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+    <!-- End of Contact Section -->
+
+    <!-- Start of Branch Office Section -->
+    <div class="hna-contact-branch-wrapper">
+
+        <div class="hna-contact-branch-container">
+            <h2 class="hna-contact-branch-title">Branch Office</h2>
+
+            <div class="hna-branch-list">
+
+                <!-- Branch 1: Badvel -->
+                <div class="hna-branch-item">
+                    <div class="hna-branch-city">Badvel</div>
+                    <div class="hna-branch-details">
+                        <div class="hna-branch-detail-row">
+                            <i class="fa-solid fa-location-dot hna-branch-icon"></i>
+                            <span>10-1-181, Above My Kalyan, Opp Navata Transport,<br>
+                                Mydukuru
+                                Road, Badvel, Andhra Pradesh – 516227.</span>
+                        </div>
+                        <div class="hna-branch-detail-row">
+                            <i class="fa-solid fa-phone hna-branch-icon"></i>
+                            <span>+91 814 209 1301</span>
+                        </div>
+                        <div class="hna-branch-detail-row">
+                            <i class="fa-solid fa-envelope hna-branch-icon"></i>
+                            <span>bvnrrca@rgmassociates.co.in</span>
+                        </div>
+                    </div>
+                    <div class="hna-branch-actions">
+                        <a href="https://maps.app.goo.gl/XiMLNKULRQSPjfHu9" target="_blank"
+                            class="hna-branch-link">
+                            Directions <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Branch 2: Hyderabad -->
+                <div class="hna-branch-item">
+                    <div class="hna-branch-city">Hyderabad</div>
+                    <div class="hna-branch-details">
+                        <div class="hna-branch-detail-row">
+                            <i class="fa-solid fa-location-dot hna-branch-icon"></i>
+                            <span>D. No: 7-13/160/161/G 1, <br>First Floor, Cyber Space Apartments, <br>
+                                Puppalaguda, Manikonda, <br>Hyderabad, Telangana – 500089.</span>
+                        </div>
+                        <div class="hna-branch-detail-row">
+                            <i class="fa-solid fa-phone hna-branch-icon"></i>
+                            <span>+91 988 519 4491</span>
+                        </div>
+                        <div class="hna-branch-detail-row">
+                            <i class="fa-solid fa-envelope hna-branch-icon"></i>
+                            <span>catejeswar@rgmassociates.co.in</span>
+                        </div>
+                    </div>
+                    <div class="hna-branch-actions">
+                        <a href="https://maps.app.goo.gl/fSajSquFWyszkUYVA" target="_blank"
+                            class="hna-branch-link">
+                            Directions <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- End of Branch Office Section -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container-fluid px-lg-5">
+            <div class="row">
+                <div class="col-md-9 py-5">
+                    <div class="row">
+                        <div class="col-md-4 mb-md-0 mb-4">
+                            <h2 class="footer-heading">About us</h2>
+                            <p>. Our team combines industry knowledge with a client-centric approach, ensuring
+                                practical and strategic insights that drive growth, enhance compliance, and optimize
+                                financial performance for businesses of all sizes, both domestically and globally..
+                            </p>
+                            <ul class="ftco-footer-social p-0">
+                                <li class="ftco-animate"><a href="#" data-toggle="tooltip" data-placement="top"
+                                        title="Twitter"><span class="fa fa-twitter"></span></a></li>
+                                <li class="ftco-animate"><a href="#" data-toggle="tooltip" data-placement="top"
+                                        title="Facebook"><span class="fa fa-facebook"></span></a></li>
+                                <li class="ftco-animate"><a href="#" data-toggle="tooltip" data-placement="top"
+                                        title="Instagram"><span class="fa fa-instagram"></span></a></li>
+                            </ul>
+                        </div>
+                        <div class="col-md-8">
+                            <div class="row justify-content-center">
+                                <div class="col-md-12 col-lg-10">
+                                    <div class="row">
+                                        <div class="col-md-4 mb-md-0 mb-4">
+                                            <h2 class="footer-heading">Services</h2>
+                                            <ul class="list-unstyled">
+                                                <li><a href="#" class="py-1 d-block">Accounting</a></li>
+                                                <li><a href="#" class="py-1 d-block">Tax compliance & Payroll</a>
+                                                </li>
+                                                <li><a href="#" class="py-1 d-block">Financial Services</a></li>
+                                                <li><a href="#" class="py-1 d-block">Growth & Funding Access</a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-4 mb-md-0 mb-4">
+                                            <h2 class="footer-heading">Discover</h2>
+                                            <ul class="list-unstyled">
+                                                <li><a href="#" class="py-1 d-block">Home</a></li>
+                                                <li><a href="#" class="py-1 d-block">About</a></li>
+                                                <li><a href="#" class="py-1 d-block">Services</a></li>
+                                                <li><a href="#" class="py-1 d-block">Calculator</a></li>
+                                                <li><a href="#" class="py-1 d-block">Contact</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-4 mb-md-0 mb-4">
+                                            <h2 class="footer-heading">Contact Us</h2>
+                                            <ul class="list-unstyled">
+                                                <li><a href="#" class="py-1 d-block">+91 709 594 9594</a></li>
+                                                <li><a href="#" class="py-1 d-block">0891 3557 565</a></li>
+                                                <li><a href="#" class="py-1 d-block">camanish@rgmassociates.co.in</a></li>
+                                                <li><a href="#" class="py-1 d-block"></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-md-5">
+                        <div class="col-md-12">
+                            <p class="copyright">
+                                <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                                Copyright &copy;
+                                <script>document.write(new Date().getFullYear());</script> All rights reserved
+                                <i class="fa fa-heart" aria-hidden="true"></i> <a href="https://.com" target="_blank"></a>
+                                <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 py-md-5 py-4 aside-stretch-right pl-lg-5">
+                    <h2 class="footer-heading">Free consultation</h2>
+                    <form action="#" class="form-consultation">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea name="" id="" cols="30" rows="3" class="form-control"
+                                placeholder="Message"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <button type="submit" class="form-control submit px-3">Send A Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loader -->
+    <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px">
+        <circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+        <circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10"
+            stroke="#F96D00" />
+    </svg></div>
+
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/scrollax.min.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+    <script src="js/google-map.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        // Simple script to hide loader after page load
+        $(window).on('load', function() {
+            $('#ftco-loader').removeClass('show');
+        });
+    </script>
+
+</body>
+</html>
